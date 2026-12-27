@@ -60,5 +60,8 @@
   },
   {
     "type": "static-method-class-reference"
+  },
+  {
+    "type": "small-package-check"
   }
 ]
