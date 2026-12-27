@@ -3,10 +3,25 @@
     "type": "mark-any"
   },
   {
+    "type": "remove-f-prefix"
+  },
+  {
+    "type": "open-to-path"
+  },
+  {
+    "type": "any-to-object"
+  },
+  {
     "type": "pydantic-config-to-model-config"
   },
   {
+    "type": "local-imports"
+  },
+  {
     "type": "pydantic-v1-to-v2"
+  },
+  {
+    "type": "str-enum-inheritance"
   },
   {
     "type": "forbidden-functions",
@@ -15,6 +30,15 @@
       "getattr",
       "patch"
     ]
+  },
+  {
+    "type": "utcnow-to-datetime-now"
+  },
+  {
+    "type": "len-as-bool"
+  },
+  {
+    "type": "typing-to-builtin"
   },
   {
     "type": "leaky-mapping-typing"
