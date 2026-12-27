@@ -56,7 +56,10 @@
     ]
   },
   {
-    "type": "multiple-public-classes-check"
+    "type": "multiple-public-classes-check",
+    "excluded_paths": [
+      "test_*.py"
+    ]
   },
   {
     "type": "static-method-class-reference"
