@@ -1,10 +1,40 @@
 [
-  {"type": "mark-any"},
-  {"type": "pydantic-config-to-model-config"},
-  {"type": "pydantic-v1-to-v2"},
-  {"type": "forbidden-functions", "forbidden_functions": ["hasattr", "getattr", "patch"]},
-  {"type": "leaky-mapping-typing"},
-  {"type": "arbitrary-types-allowed-check"},
-  {"type": "instance-of-pydantic-model-detector"},
-  {"type": "comment-detector", "patterns": ["type:\\s*ignore"]}
+  {
+    "type": "mark-any"
+  },
+  {
+    "type": "pydantic-config-to-model-config"
+  },
+  {
+    "type": "pydantic-v1-to-v2"
+  },
+  {
+    "type": "forbidden-functions",
+    "forbidden_functions": [
+      "hasattr",
+      "getattr",
+      "patch"
+    ]
+  },
+  {
+    "type": "leaky-mapping-typing"
+  },
+  {
+    "type": "arbitrary-types-allowed-check"
+  },
+  {
+    "type": "instance-of-pydantic-model-detector"
+  },
+  {
+    "type": "comment-detector",
+    "patterns": [
+      "type:\\s*ignore"
+    ]
+  },
+  {
+    "type": "multiple-public-classes-check"
+  },
+  {
+    "type": "static-method-class-reference"
+  }
 ]
