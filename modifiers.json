@@ -66,5 +66,8 @@
   },
   {
     "type": "small-package-check"
+  },
+  {
+    "type": "class-var-without-default-check"
   }
 ]
