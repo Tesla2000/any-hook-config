@@ -62,6 +62,12 @@
     ]
   },
   {
+    "type": "too-many-public-methods-check",
+    "excluded_paths": [
+      "test_*.py"
+    ]
+  },
+  {
     "type": "static-method-class-reference"
   },
   {
